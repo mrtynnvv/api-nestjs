@@ -11,7 +11,7 @@ import { Type } from 'class-transformer';
 
 export class CreateFoodEntryDto {
   @IsString()
-  @Length(1, 100)
+  @Length(1, 300)
   title: string;
 
   @Type(() => Number)
